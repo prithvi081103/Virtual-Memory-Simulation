@@ -1,0 +1,10 @@
+# Compiled object files
+*.o
+
+# Compiled binaries
+os_manager
+client_process
+main
+
+# Mac OS files
+.DS_Store
